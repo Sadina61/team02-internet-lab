@@ -74,6 +74,6 @@
 - [x] UFW firewall configured
 - [x] Local hostname resolution configured
 - [x] Private Git repository created
-- [ ] Required laptop software installed
-- [ ] VirtualBox snapshots created
-- [ ] Final submission evidence collected
+- [x] Required laptop software installed
+- [x] VirtualBox snapshots created
+- [x] Final submission evidence collected
