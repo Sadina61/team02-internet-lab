@@ -20,7 +20,7 @@
 
 | Configuration | VM1 | VM2 |
 |---|---|---|
-| Hostname | ns1 | ns2 |
+| Hostname | ns1.team02.bct.lab | ns2.team02.bct.lab |
 | RAM | 2 GB | 1 GB |
 | CPU | 2 vCPU | 1 vCPU |
 | Virtual Disk | 30 GB | 30 GB |
